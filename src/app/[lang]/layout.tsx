@@ -2,6 +2,7 @@ import type { Viewport } from "next";
 import { Bodoni_Moda, Jost } from "next/font/google";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
+import { Analytics } from "@vercel/analytics/next";
 import { LOCALES, isLocale } from "@/lib/site";
 import "../globals.css";
 
@@ -49,7 +50,11 @@ export default async function RootLayout({
         {/* Sin JS, las secciones se muestran sin animación de entrada. */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
       </head>
-      <body className="font-body">{children}</body>
+      <body className="font-body">
+        {children}
+        {/* Vercel Web Analytics: sin cookies ni datos personales */}
+        <Analytics />
+      </body>
     </html>
   );
 }
