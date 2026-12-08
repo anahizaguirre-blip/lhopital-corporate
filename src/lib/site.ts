@@ -96,10 +96,10 @@ export const BRANDS: Brand[] = [
   { key: "resqjack", name: "Res-Q-Jack", division: "fr", logo: "2021_RQJ_Logo-with_tag-light_BG", aspect: 6.9, treatment: "white" },
   { key: "trelleborg", name: "Trelleborg", division: "fr", logo: "trelleborg", aspect: 2.39, treatment: "white" },
   { key: "supervac", name: "SuperVac", division: "fr", logo: "supervac", aspect: 5.72, treatment: "white" },
-  { key: "hexarmor", name: "HexArmor", division: "fr", logo: "HexArmor_navy", aspect: 4.25, treatment: "white" },
   // En blanco el sello rojo se volvería un bloque liso y se perdería la cabeza del león.
   { key: "lion", name: "LION", division: "fr", logo: "LION_Corporate_Logo_tagline_red_stamp_reverse", aspect: 2.35, treatment: "mono" },
   { key: "salesbotix", name: "Sales Botix", division: "fr", logo: "SalesBotix-navy", aspect: 1.49, treatment: "white" },
+  { key: "hexarmor", name: "HexArmor", division: "fr", logo: "HexArmor_navy", aspect: 4.25, treatment: "white" },
   { key: "hedon", name: "Hedon", division: "moto", logo: "hedon-white", aspect: 4.31, treatment: "white" },
   { key: "beeline", name: "Beeline", division: "moto", logo: "motoii", aspect: 2.83, treatment: "white" },
   { key: "tees", name: "Lhopital Tee's", division: "moto", logo: "frase_horizontal_invertido", aspect: 4.52, treatment: "white" },
