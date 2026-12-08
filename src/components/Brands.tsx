@@ -58,7 +58,7 @@ export default function Brands({ t, label }: { t: Dictionary["brands"]; label: s
           </div>
           <ul
             className={`mt-8 grid grid-cols-1 border-l border-t border-gold/15 min-[420px]:grid-cols-2 ${
-              g.brands.length > 3 ? "lg:grid-cols-4" : "lg:grid-cols-3"
+              g.brands.length % 3 === 0 ? "lg:grid-cols-3" : "lg:grid-cols-4"
             }`}
           >
             {g.brands.map((b) => (
