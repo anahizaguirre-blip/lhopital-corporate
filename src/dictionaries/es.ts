@@ -77,7 +77,7 @@ const es: Dictionary = {
       supervac: { origin: "EE. UU.", type: "Distribución exclusiva" },
       hexarmor: { origin: "EE. UU.", type: "Distribución autorizada" },
       lion: { origin: "EE. UU.", type: "Distribución autorizada" },
-      salesbotix: { origin: "EE. UU.", type: "High Technology" },
+      salesbotix: { origin: "EE. UU.", type: "High Technology Partner" },
       hedon: { origin: "Reino Unido", type: "Distribución exclusiva" },
       beeline: { origin: "Reino Unido", type: "Distribución exclusiva" },
       tees: { origin: "México", type: "Marca propia" },
