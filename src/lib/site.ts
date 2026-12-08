@@ -99,7 +99,7 @@ export const BRANDS: Brand[] = [
   { key: "hexarmor", name: "HexArmor", division: "fr", logo: "HexArmor_navy", aspect: 4.25, treatment: "white" },
   // En blanco el sello rojo se volvería un bloque liso y se perdería la cabeza del león.
   { key: "lion", name: "LION", division: "fr", logo: "LION_Corporate_Logo_tagline_red_stamp_reverse", aspect: 2.35, treatment: "mono" },
-  { key: "salesbotix", name: "Sales Botix", division: "fr", logo: "SalesBotix-navy", aspect: 4.5, treatment: "white" },
+  { key: "salesbotix", name: "Sales Botix", division: "fr", logo: "SalesBotix-navy", aspect: 1.49, treatment: "white" },
   { key: "hedon", name: "Hedon", division: "moto", logo: "hedon-white", aspect: 4.31, treatment: "white" },
   { key: "beeline", name: "Beeline", division: "moto", logo: "motoii", aspect: 2.83, treatment: "white" },
   { key: "tees", name: "Lhopital Tee's", division: "moto", logo: "frase_horizontal_invertido", aspect: 4.52, treatment: "white" },
